@@ -333,4 +333,5 @@ collection = m_db.userCollection
 - CRUD Operations
 - Login page (Authorization & Authentication) --> which users are allowed to view certain data, add users, delete users...
 - Frontend
+- Production Mode
 
