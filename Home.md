@@ -329,6 +329,7 @@ collection = m_db.userCollection
 ## Следно?
 - Тестирање со Pytest
 - Интеграција со Тelegram
+- Подобра структура со Flask Blueprints (example: Separate models directory for the SQLAlchemy models)
 - CRUD Operations
 - Login page (Authorization & Authentication) --> which users are allowed to view certain data, add users, delete users...
 - Frontend
