@@ -326,4 +326,10 @@ collection = m_db.userCollection
 -Tестирање на get_mongodb_users() АPI
  1. test_get_mongodb_users_success
 
+## Следно?
+- Тестирање со Pytest
+- Интеграција со Тelegram
+- CRUD Operations
+- Login page (Authorization & Authentication) --> which users are allowed to view certain data, add users, delete users...
+- Frontend
 
